@@ -1,0 +1,2 @@
+configuration,best_epoch,test_size,test_loss,test_accuracy
+Constant,4,1000,0.5897791748046874,0.784

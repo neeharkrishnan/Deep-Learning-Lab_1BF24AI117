@@ -1,0 +1,2 @@
+configuration,device,train_size,val_size,batch_size,epochs_budget,epochs_run,best_epoch,updates,parameters,runtime_seconds,initial_lr,final_lr,selected_val_loss,selected_val_accuracy,final_train_loss,final_train_accuracy,final_val_loss,final_val_accuracy,final_accuracy_gap,final_loss_gap
+Early stopping,cpu,256,1000,64,40,18,13,72,669706,0.6052544170088368,0.001,0.001,0.8259892578125,0.704,0.19787831604480743,0.93359375,0.94524072265625,0.715,0.21859375000000003,0.7473624066114426

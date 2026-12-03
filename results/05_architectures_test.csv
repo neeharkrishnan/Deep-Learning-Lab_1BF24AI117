@@ -1,0 +1,2 @@
+configuration,best_epoch,test_size,test_loss,test_accuracy
+Residual,4,1000,0.57440625,0.781
