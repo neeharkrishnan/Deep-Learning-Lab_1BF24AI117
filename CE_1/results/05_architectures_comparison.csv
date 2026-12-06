@@ -1,3 +1,0 @@
-configuration,device,train_size,val_size,batch_size,epochs_budget,epochs_run,best_epoch,updates,parameters,runtime_seconds,initial_lr,final_lr,selected_val_loss,selected_val_accuracy,final_train_loss,final_train_accuracy,final_val_loss,final_val_accuracy,final_accuracy_gap,final_loss_gap
-Plain,cpu,5000,1000,64,4,4,4,316,200842,1.1312621660035802,0.001,0.001,0.86663330078125,0.662,0.790006689453125,0.6768,0.86663330078125,0.662,0.014799999999999924,0.07662661132812498
-Residual,cpu,5000,1000,64,4,4,4,316,200842,1.2522069589904277,0.001,0.001,0.5362744140625,0.821,0.4685849609375,0.8252,0.5362744140625,0.821,0.0042000000000000925,0.06768945312499997
